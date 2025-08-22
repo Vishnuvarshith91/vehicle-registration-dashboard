@@ -1,0 +1,8 @@
+vehicle-registration-dashboard/
+├── app.py # Main Streamlit application
+├── vehicle_registration_data.csv # Monthly registration dataset
+├── yearly_growth_data.csv # Year-over-Year growth data
+├── quarterly_growth_data.csv # Quarter-over-Quarter growth data
+├── requirements.txt # Python dependencies
+├── README.md # This file
+└── (other optional files)
